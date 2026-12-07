@@ -2,7 +2,7 @@
 
 Notebook Python untuk mensimulasikan pelepasan LNG bertekanan dari lubang kebocoran, mencakup **flash-off** (penguapan seketika), pembentukan **aerosol**, dan **rainout** (droplet cair yang jatuh ke tanah) dalam ruang **tiga dimensi**. Hasilnya berupa neraca massa, lintasan droplet, dan peta sebaran rainout di permukaan tanah.
 
-> **File utama:** ['3D_flashoff_and_rainout_lng'](3D_flashoff_and_rainout_lng)
+> **File utama:** ['3D_Flashoff_and_Rainout_LNG'](3D_Flashoff_and_Rainout_LNG)
 > Notebook ini dapat langsung dijalankan di **Google Colab**.
 
 ---
